@@ -1,0 +1,17 @@
+{
+  "name": "Bilan de vie",
+  "short_name": "Bilan",
+  "description": "Un bilan à la fin de chaque mois, scellé jusqu'au récap de fin d'année.",
+  "lang": "fr",
+  "id": "../",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f4f8f6",
+  "theme_color": "#f4f8f6",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,30 @@
+/* theme.css : finitions de l'identité du Bilan (piste émeraude, moderne). Uniquement des variables.
+   --d1, --d2, --d3 : les trois teintes du dégradé (enveloppes, curseurs, boutons). */
+:root {
+  --d1: #2ef0a6; --d2: #00c483; --d3: #00806a;
+  --degrade: linear-gradient(135deg, var(--d1), var(--d2) 50%, var(--d3));
+  --carte-contour: transparent;
+  --carte-ombre: 0 1px 2px rgba(0, 40, 30, .04), 0 8px 24px rgba(0, 40, 30, .06);
+  --btn-fond: var(--degrade);
+  --btn-survol: linear-gradient(135deg, #1fe09a, #00b377 50%, #00705d);
+  --btn-relief: 0 6px 18px rgba(0, 166, 118, .30);
+  --rayon-onglets: 24px;
+  --fond-base: #f4f8f6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="clair"]) {
+    --accent: #2ee6a0;
+    --fond-base: #0b0f0d; --carte-base: #141a17; --carte-2-base: #1c2420; --bord: #26302b;
+    --carte-contour: rgba(255, 255, 255, .05);
+    --verre: rgba(20, 26, 23, .84);
+    --btn-relief: none;
+  }
+}
+:root[data-theme="sombre"] {
+  --accent: #2ee6a0;
+  --fond-base: #0b0f0d; --carte-base: #141a17; --carte-2-base: #1c2420; --bord: #26302b;
+  --carte-contour: rgba(255, 255, 255, .05);
+  --verre: rgba(20, 26, 23, .84);
+  --btn-relief: none;
+}
